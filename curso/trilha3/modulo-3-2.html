@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 3.2 ê¢â¬â A Ponte: Controle de Qualquer Lugar | Por Dentro do Claude Code</title>
+  <title>Módulo 3.2 — A Ponte: Controle de Qualquer Lugar | Por Dentro do Claude Code</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -64,35 +64,7 @@
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-900\/20 { background-color: rgba(5, 150, 105, 0.08); }
     html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -102,21 +74,21 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸âÂ</span>
+            <span class="text-2xl">🔍</span>
             <span class="font-bold text-lg hidden sm:inline">Por Dentro do Claude Code</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-claudecode-estrutura" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
             <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
           </a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors">
-            <span class="sm:hidden">T2</span><span class="hidden sm:inline">NêÂºcleo</span>
+            <span class="sm:hidden">T2</span><span class="hidden sm:inline">Núcleo</span>
           </a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10">
-            <span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span>
+            <span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span>
           </a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
             <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -130,32 +102,32 @@
   <!-- Breadcrumb -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-purple-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-purple-400">Trilha 3</a>
       <span>/</span>
-      <span class="text-purple-400">MêÂ³dulo 3.2</span>
+      <span class="text-purple-400">Módulo 3.2</span>
     </div>
   </nav>
 
   <!-- Header -->
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.2</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸Åâ° A Ponte: Controle de Qualquer Lugar</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">A ponte conecta seu terminal ao browser, VS Code ou JetBrains. ComunicaêÂ§êÂ£o bidirecional com autenticaêÂ§êÂ£o JWT, WebSocket e suporte a mêÂºltiplas sessêÂµes simultêÂ¢neas.</p>
+      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.2</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">🌉 A Ponte: Controle de Qualquer Lugar</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">A ponte conecta seu terminal ao browser, VS Code ou JetBrains. Comunicação bidirecional com autenticação JWT, WebSocket e suporte a múltiplas sessões simultâneas.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">6</div>
-          <div class="text-xs text-neutral-400">TêÂ³picos</div>
+          <div class="text-xs text-neutral-400">Tópicos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">30</div>
           <div class="text-xs text-neutral-400">Minutos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-          <div class="text-xl font-bold text-purple-400">AvanêÂ§ado</div>
-          <div class="text-xs text-neutral-400">NêÂ­vel</div>
+          <div class="text-xl font-bold text-purple-400">Avançado</div>
+          <div class="text-xs text-neutral-400">Nível</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">Teoria</div>
@@ -174,43 +146,43 @@
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ ConexêÂ£o Bidirecional</h2>
+        <h2 class="text-2xl font-bold">🔗 Conexão Bidirecional</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Terminal e browser/IDE comunicam em tempo real. A ponte êÂ© o componente que permite ao Claude Code ser controlado remotamente ê¢â¬â vocêÂª digita no VS Code, e o terminal executa. O terminal gera resultados, e o browser exibe. Tudo em milissegundos.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Terminal e browser/IDE comunicam em tempo real. A ponte é o componente que permite ao Claude Code ser controlado remotamente — você digita no VS Code, e o terminal executa. O terminal gera resultados, e o browser exibe. Tudo em milissegundos.</p>
 
       <!-- Diagram -->
       <div class="my-8 rounded-xl overflow-hidden border border-dark-600">
         <img src="../../doc/claude_code_arquitetura_pt_br/claude_code_imgs/diagrama_ponte_pt.png" alt="Diagrama da ponte bidirecional do Claude Code" class="w-full">
-        <div class="p-4 bg-dark-800 text-sm text-neutral-400">VisêÂ£o geral da ponte: conexêÂ£o bidirecional entre terminal, browser e IDEs.</div>
+        <div class="p-4 bg-dark-800 text-sm text-neutral-400">Visão geral da ponte: conexão bidirecional entre terminal, browser e IDEs.</div>
       </div>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">O Que êâ° a Ponte</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">O Que É a Ponte</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Camada de comunicaêÂ§êÂ£o</strong> ê¢â¬â a ponte êÂ© o middleware que conecta o processo CLI do Claude Code a interfaces externas (browser, VS Code, JetBrains)</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Camada de comunicação</strong> — a ponte é o middleware que conecta o processo CLI do Claude Code a interfaces externas (browser, VS Code, JetBrains)</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Bidirecional por design</strong> ê¢â¬â dados fluem nos dois sentidos: do terminal para o browser e do browser para o terminal</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Bidirecional por design</strong> — dados fluem nos dois sentidos: do terminal para o browser e do browser para o terminal</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tempo real</strong> ê¢â¬â streaming contêÂ­nuo permite ver resultados conforme sêÂ£o gerados, sem esperar a resposta completa</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tempo real</strong> — streaming contínuo permite ver resultados conforme são gerados, sem esperar a resposta completa</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">AgnêÂ³stica de frontend</strong> ê¢â¬â a mesma ponte serve browser, VS Code e JetBrains sem modificaêÂ§êÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Agnóstica de frontend</strong> — a mesma ponte serve browser, VS Code e JetBrains sem modificação</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ Ponte na PrêÂ¡tica</h3>
-        <p class="text-neutral-300 leading-relaxed">Quando vocêÂª abre o Claude Code no VS Code, a extensêÂ£o nêÂ£o roda o modelo localmente ê¢â¬â ela se conecta via ponte ao processo CLI que jêÂ¡ estêÂ¡ rodando no seu terminal. Isso significa que fechar o VS Code nêÂ£o mata a sessêÂ£o, e vocêÂª pode reconectar a qualquer momento. A ponte mantêÂ©m o estado mesmo quando o frontend desconecta.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Ponte na Prática</h3>
+        <p class="text-neutral-300 leading-relaxed">Quando você abre o Claude Code no VS Code, a extensão não roda o modelo localmente — ela se conecta via ponte ao processo CLI que já está rodando no seu terminal. Isso significa que fechar o VS Code não mata a sessão, e você pode reconectar a qualquer momento. A ponte mantém o estado mesmo quando o frontend desconecta.</p>
       </div>
     </section>
 
@@ -220,9 +192,9 @@
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¤ Fluxo de Dados</h2>
+        <h2 class="text-2xl font-bold">📤 Fluxo de Dados</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte opera em duas direêÂ§êÂµes com tipos de dados distintos. Upstream carrega resultados e respostas do terminal para o browser. Downstream traz mensagens do usuêÂ¡rio e decisêÂµes de permissêÂ£o do browser para o terminal. Cada direêÂ§êÂ£o tem seu prêÂ³prio protocolo e formato.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte opera em duas direções com tipos de dados distintos. Upstream carrega resultados e respostas do terminal para o browser. Downstream traz mensagens do usuário e decisões de permissão do browser para o terminal. Cada direção tem seu próprio protocolo e formato.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -230,42 +202,42 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream (terminal ê¢â â browser)</strong> ê¢â¬â resultados de ferramentas, respostas do modelo, logs de execuêÂ§êÂ£o e status de progresso</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream (terminal → browser)</strong> — resultados de ferramentas, respostas do modelo, logs de execução e status de progresso</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream (browser ê¢â â terminal)</strong> ê¢â¬â mensagens do usuêÂ¡rio, aprovaêÂ§êÂµes de permissêÂ£o, cancelamentos e configuraêÂ§êÂµes</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream (browser → terminal)</strong> — mensagens do usuário, aprovações de permissão, cancelamentos e configurações</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">AssimêÂ©trico por natureza</strong> ê¢â¬â upstream êÂ© streaming contêÂ­nuo (muitos dados), downstream êÂ© pontual (aêÂ§êÂµes do usuêÂ¡rio)</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Assimétrico por natureza</strong> — upstream é streaming contínuo (muitos dados), downstream é pontual (ações do usuário)</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">SerializaêÂ§êÂ£o JSON</strong> ê¢â¬â todos os dados sêÂ£o serializados em JSON para transporte uniforme entre plataformas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Serialização JSON</strong> — todos os dados são serializados em JSON para transporte uniforme entre plataformas</p>
           </div>
         </div>
       </div>
 
       <!-- Box: Dados/Pesquisa -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-blue-400 mb-4">ê°Å¸âÅ  Tipos de Dados em Cada DireêÂ§êÂ£o</h3>
+        <h3 class="text-lg font-bold text-blue-400 mb-4">📊 Tipos de Dados em Cada Direção</h3>
         <div class="space-y-4">
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream - Resultados:</strong> saêÂ­da de ferramentas (Bash, Read, Edit), respostas do modelo em streaming, diffs de arquivos modificados</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream - Resultados:</strong> saída de ferramentas (Bash, Read, Edit), respostas do modelo em streaming, diffs de arquivos modificados</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream - Metadados:</strong> tokens consumidos, custo estimado, duraêÂ§êÂ£o da requisiêÂ§êÂ£o, status de cache</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Upstream - Metadados:</strong> tokens consumidos, custo estimado, duração da requisição, status de cache</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream - Comandos:</strong> novas mensagens do usuêÂ¡rio, aprovaêÂ§êÂ£o/rejeiêÂ§êÂ£o de permissêÂµes, interrupêÂ§êÂ£o de execuêÂ§êÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream - Comandos:</strong> novas mensagens do usuário, aprovação/rejeição de permissões, interrupção de execução</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream - ConfiguraêÂ§êÂ£o:</strong> mudanêÂ§a de modo de permissêÂ£o, ajuste de modelo, alteraêÂ§êÂ£o de diretêÂ³rio de trabalho</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Downstream - Configuração:</strong> mudança de modo de permissão, ajuste de modelo, alteração de diretório de trabalho</p>
           </div>
         </div>
       </div>
@@ -277,37 +249,37 @@
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ AutenticaêÂ§êÂ£o JWT</h2>
+        <h2 class="text-2xl font-bold">🔑 Autenticação JWT</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte usa JSON Web Tokens para autenticaêÂ§êÂ£o. Cada sessêÂ£o recebe um token com refresh automêÂ¡tico programado, garantindo sessêÂµes contêÂ­nuas de atêÂ© 24 horas sem interrupêÂ§êÂ£o. O token viaja em cada requisiêÂ§êÂ£o, validando que o frontend conectado êÂ© legêÂ­timo.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte usa JSON Web Tokens para autenticação. Cada sessão recebe um token com refresh automático programado, garantindo sessões contínuas de até 24 horas sem interrupção. O token viaja em cada requisição, validando que o frontend conectado é legítimo.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">Como Funciona a AutenticaêÂ§êÂ£o</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">Como Funciona a Autenticação</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">JWT com claims de sessêÂ£o</strong> ê¢â¬â cada token carrega o ID da sessêÂ£o, permissêÂµes e timestamp de expiraêÂ§êÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">JWT com claims de sessão</strong> — cada token carrega o ID da sessão, permissões e timestamp de expiração</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Refresh automêÂ¡tico</strong> ê¢â¬â antes do token expirar, o sistema solicita um novo automaticamente, sem intervenêÂ§êÂ£o do usuêÂ¡rio</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Refresh automático</strong> — antes do token expirar, o sistema solicita um novo automaticamente, sem intervenção do usuário</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">SessêÂµes de 24 horas</strong> ê¢â¬â tokens têÂªm validade longa para suportar sessêÂµes de desenvolvimento extensas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Sessões de 24 horas</strong> — tokens têm validade longa para suportar sessões de desenvolvimento extensas</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">ValidaêÂ§êÂ£o em cada requisiêÂ§êÂ£o</strong> ê¢â¬â tanto upstream quanto downstream validam o token antes de processar dados</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Validação em cada requisição</strong> — tanto upstream quanto downstream validam o token antes de processar dados</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ SeguranêÂ§a da ComunicaêÂ§êÂ£o</h3>
-        <p class="text-neutral-300 leading-relaxed">O JWT garante que apenas frontends autorizados possam se conectar ao seu processo CLI. Isso êÂ© crucial porque a ponte expêÂµe acesso a ferramentas poderosas (Bash, ediêÂ§êÂ£o de arquivos). Sem autenticaêÂ§êÂ£o, qualquer processo local poderia enviar comandos ao Claude Code. O refresh automêÂ¡tico elimina a fricêÂ§êÂ£o de re-autenticar manualmente durante sessêÂµes longas de desenvolvimento.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Segurança da Comunicação</h3>
+        <p class="text-neutral-300 leading-relaxed">O JWT garante que apenas frontends autorizados possam se conectar ao seu processo CLI. Isso é crucial porque a ponte expõe acesso a ferramentas poderosas (Bash, edição de arquivos). Sem autenticação, qualquer processo local poderia enviar comandos ao Claude Code. O refresh automático elimina a fricção de re-autenticar manualmente durante sessões longas de desenvolvimento.</p>
       </div>
     </section>
 
@@ -317,9 +289,9 @@
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¡ WebSocket e HTTP</h2>
+        <h2 class="text-2xl font-bold">📡 WebSocket e HTTP</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte usa dois protocolos distintos para tipos diferentes de operaêÂ§êÂ£o. WebSocket para leituras com streaming contêÂ­nuo ê¢â¬â ideal para receber respostas do modelo em tempo real. HTTP POST para escritas ê¢â¬â aêÂ§êÂµes pontuais como enviar mensagens ou aprovar permissêÂµes.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte usa dois protocolos distintos para tipos diferentes de operação. WebSocket para leituras com streaming contínuo — ideal para receber respostas do modelo em tempo real. HTTP POST para escritas — ações pontuais como enviar mensagens ou aprovar permissões.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -327,30 +299,30 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">WebSocket para leituras</strong> ê¢â¬â conexêÂ£o persistente que permite streaming token a token sem overhead de reconexêÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">WebSocket para leituras</strong> — conexão persistente que permite streaming token a token sem overhead de reconexão</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST para escritas</strong> ê¢â¬â requisiêÂ§êÂµes pontuais com confirmaêÂ§êÂ£o de recebimento, ideais para aêÂ§êÂµes discretas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST para escritas</strong> — requisições pontuais com confirmação de recebimento, ideais para ações discretas</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">SeparaêÂ§êÂ£o de responsabilidades</strong> ê¢â¬â leituras sêÂ£o contêÂ­nuas e volumosas, escritas sêÂ£o esporêÂ¡dicas e leves</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Separação de responsabilidades</strong> — leituras são contínuas e volumosas, escritas são esporádicas e leves</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Fallback gracioso</strong> ê¢â¬â se WebSocket cair, o sistema pode reestabelecer sem perder o estado da conversa</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Fallback gracioso</strong> — se WebSocket cair, o sistema pode reestabelecer sem perder o estado da conversa</p>
           </div>
         </div>
       </div>
 
       <!-- Box: Dados/Pesquisa -->
       <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-blue-400 mb-4">ê°Å¸âÅ  ComparaêÂ§êÂ£o de Protocolos</h3>
+        <h3 class="text-lg font-bold text-blue-400 mb-4">📊 Comparação de Protocolos</h3>
         <div class="space-y-4">
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">WebSocket - LatêÂªncia:</strong> conexêÂ£o jêÂ¡ aberta, dados chegam imediatamente sem handshake adicional</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">WebSocket - Latência:</strong> conexão já aberta, dados chegam imediatamente sem handshake adicional</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
@@ -358,11 +330,11 @@
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST - Confiabilidade:</strong> cada aêÂ§êÂ£o retorna status code confirmando sucesso ou falha</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST - Confiabilidade:</strong> cada ação retorna status code confirmando sucesso ou falha</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-blue-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST - Simplicidade:</strong> sem estado de conexêÂ£o a gerenciar, cada requisiêÂ§êÂ£o êÂ© autocontida</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">HTTP POST - Simplicidade:</strong> sem estado de conexão a gerenciar, cada requisição é autocontida</p>
           </div>
         </div>
       </div>
@@ -374,29 +346,29 @@
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ V1 vs V2</h2>
+        <h2 class="text-2xl font-bold">🔄 V1 vs V2</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte evoluiu entre duas versêÂµes com filosofias distintas. V1 usa a API de Ambiente ê¢â¬â registra dispositivos, pesquisa sessêÂµes disponêÂ­veis e gera sessêÂµes novas. V2 simplifica com SessêÂ£o Direta, Server-Sent Events (SSE) e o conceito de êÂ©pocas para sincronizaêÂ§êÂ£o.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte evoluiu entre duas versões com filosofias distintas. V1 usa a API de Ambiente — registra dispositivos, pesquisa sessões disponíveis e gera sessões novas. V2 simplifica com Sessão Direta, Server-Sent Events (SSE) e o conceito de épocas para sincronização.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">EvoluêÂ§êÂ£o da Ponte</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">Evolução da Ponte</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">V1 - API de Ambiente</strong> ê¢â¬â registro de dispositivos, pesquisa de sessêÂµes disponêÂ­veis, geraêÂ§êÂ£o de novas sessêÂµes via API REST</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">V1 - API de Ambiente</strong> — registro de dispositivos, pesquisa de sessões disponíveis, geração de novas sessões via API REST</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">V2 - SessêÂ£o Direta</strong> ê¢â¬â conexêÂ£o direta sem registro prêÂ©vio, SSE para streaming e êÂ©pocas para controle de sincronizaêÂ§êÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">V2 - Sessão Direta</strong> — conexão direta sem registro prévio, SSE para streaming e épocas para controle de sincronização</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">SSE em V2</strong> ê¢â¬â Server-Sent Events substitui parte do WebSocket, oferecendo streaming unidirecional mais simples</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">SSE em V2</strong> — Server-Sent Events substitui parte do WebSocket, oferecendo streaming unidirecional mais simples</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">êâ°pocas em V2</strong> ê¢â¬â contador incremental que garante ordenaêÂ§êÂ£o correta de eventos mesmo com reconexêÂµes</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Épocas em V2</strong> — contador incremental que garante ordenação correta de eventos mesmo com reconexões</p>
           </div>
         </div>
       </div>
@@ -411,7 +383,7 @@
           <ul class="space-y-3">
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">ConexêÂ£o direta sem registro prêÂ©vio de dispositivo</span>
+              <span class="text-neutral-300">Conexão direta sem registro prévio de dispositivo</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
@@ -419,18 +391,18 @@
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">êâ°pocas garantem sincronizaêÂ§êÂ£o mesmo apêÂ³s desconexêÂµes</span>
+              <span class="text-neutral-300">Épocas garantem sincronização mesmo após desconexões</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">Menor latêÂªncia de setup inicial da sessêÂ£o</span>
+              <span class="text-neutral-300">Menor latência de setup inicial da sessão</span>
             </li>
           </ul>
         </div>
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
           <h3 class="text-lg font-bold text-red-400 mb-4 flex items-center">
             <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-            V1 - LimitaêÂ§êÂµes
+            V1 - Limitações
           </h3>
           <ul class="space-y-3">
             <li class="flex items-start space-x-2">
@@ -439,15 +411,15 @@
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
-              <span class="text-neutral-300">Pesquisa de sessêÂµes adiciona latêÂªncia ao fluxo</span>
+              <span class="text-neutral-300">Pesquisa de sessões adiciona latência ao fluxo</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
-              <span class="text-neutral-300">Sem conceito de êÂ©pocas, reconexêÂµes podem perder eventos</span>
+              <span class="text-neutral-300">Sem conceito de épocas, reconexões podem perder eventos</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
-              <span class="text-neutral-300">Mais complexo de implementar para integraêÂ§êÂµes customizadas</span>
+              <span class="text-neutral-300">Mais complexo de implementar para integrações customizadas</span>
             </li>
           </ul>
         </div>
@@ -460,81 +432,81 @@
     <section id="topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ê¯Â¸Â MêÂºltiplas SessêÂµes</h2>
+        <h2 class="text-2xl font-bold">🖥️ Múltiplas Sessões</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte suporta mêÂºltiplas sessêÂµes simultêÂ¢neas, cada uma em seu prêÂ³prio worktree git. O sistema usa heartbeat para monitorar conexêÂµes ativas e watchdogs de timeout para limpar sessêÂµes abandonadas. Isso permite trabalhar em vêÂ¡rias branches ao mesmo tempo com instêÂ¢ncias independentes do Claude Code.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A ponte suporta múltiplas sessões simultâneas, cada uma em seu próprio worktree git. O sistema usa heartbeat para monitorar conexões ativas e watchdogs de timeout para limpar sessões abandonadas. Isso permite trabalhar em várias branches ao mesmo tempo com instâncias independentes do Claude Code.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">SessêÂµes SimultêÂ¢neas</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">Sessões Simultâneas</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Uma sessêÂ£o por worktree</strong> ê¢â¬â cada git worktree pode ter sua prêÂ³pria instêÂ¢ncia do Claude Code com contexto isolado</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Uma sessão por worktree</strong> — cada git worktree pode ter sua própria instância do Claude Code com contexto isolado</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Heartbeat periêÂ³dico</strong> ê¢â¬â a ponte envia sinais regulares para confirmar que a sessêÂ£o ainda estêÂ¡ ativa</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Heartbeat periódico</strong> — a ponte envia sinais regulares para confirmar que a sessão ainda está ativa</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Watchdog de timeout</strong> ê¢â¬â sessêÂµes que param de enviar heartbeat sêÂ£o encerradas automaticamente para liberar recursos</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Watchdog de timeout</strong> — sessões que param de enviar heartbeat são encerradas automaticamente para liberar recursos</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Isolamento total</strong> ê¢â¬â cada sessêÂ£o tem seu prêÂ³prio contexto, conversa e estado de ferramentas, sem interferêÂªncia cruzada</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Isolamento total</strong> — cada sessão tem seu próprio contexto, conversa e estado de ferramentas, sem interferência cruzada</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ SessêÂµes na PrêÂ¡tica</h3>
-        <p class="text-neutral-300 leading-relaxed">Use mêÂºltiplas sessêÂµes quando estiver trabalhando em features paralelas. Crie um worktree para cada branch, abra uma instêÂ¢ncia do Claude Code em cada um, e trabalhe simultaneamente. O heartbeat garante que sessêÂµes esquecidas serêÂ£o limpas automaticamente. Monitore o consumo de recursos ê¢â¬â cada sessêÂ£o consome memêÂ³ria e tokens independentemente.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Sessões na Prática</h3>
+        <p class="text-neutral-300 leading-relaxed">Use múltiplas sessões quando estiver trabalhando em features paralelas. Crie um worktree para cada branch, abra uma instância do Claude Code em cada um, e trabalhe simultaneamente. O heartbeat garante que sessões esquecidas serão limpas automaticamente. Monitore o consumo de recursos — cada sessão consome memória e tokens independentemente.</p>
       </div>
     </section>
 
     <!-- ============================================================ -->
-    <!-- RESUMO DO MêâDULO -->
+    <!-- RESUMO DO MÓDULO -->
     <!-- ============================================================ -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
         <h2 class="text-2xl font-bold mb-6 flex items-center">
-          <span class="mr-3">ê°Å¸ââ¹</span> Resumo do MêÂ³dulo
+          <span class="mr-3">📋</span> Resumo do Módulo
         </h2>
         <div class="space-y-4 mb-8">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">A ponte conecta terminal a browser/IDE com comunicaêÂ§êÂ£o bidirecional em tempo real</span>
+            <span class="text-neutral-300">A ponte conecta terminal a browser/IDE com comunicação bidirecional em tempo real</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">Upstream carrega resultados para o browser, downstream traz comandos do usuêÂ¡rio para o terminal</span>
+            <span class="text-neutral-300">Upstream carrega resultados para o browser, downstream traz comandos do usuário para o terminal</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">AutenticaêÂ§êÂ£o JWT com refresh automêÂ¡tico garante sessêÂµes seguras de atêÂ© 24 horas</span>
+            <span class="text-neutral-300">Autenticação JWT com refresh automático garante sessões seguras de até 24 horas</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">WebSocket para streaming contêÂ­nuo de leituras, HTTP POST para escritas pontuais</span>
+            <span class="text-neutral-300">WebSocket para streaming contínuo de leituras, HTTP POST para escritas pontuais</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">V2 simplifica com SessêÂ£o Direta, SSE e êÂ©pocas ê¢â¬â superando as limitaêÂ§êÂµes do registro de V1</span>
+            <span class="text-neutral-300">V2 simplifica com Sessão Direta, SSE e épocas — superando as limitações do registro de V1</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">MêÂºltiplas sessêÂµes simultêÂ¢neas em worktrees git com heartbeat e watchdogs de timeout</span>
+            <span class="text-neutral-300">Múltiplas sessões simultâneas em worktrees git com heartbeat e watchdogs de timeout</span>
           </div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
-          <p class="text-neutral-300">3.3 - ê°Å¸âÂ® As Coisas Secretas</p>
+          <h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3>
+          <p class="text-neutral-300">3.3 - 🔮 As Coisas Secretas</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para Trilha</a>
-          <a href="modulo-3-3.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para Trilha</a>
+          <a href="modulo-3-3.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Próximo Módulo →</a>
         </div>
       </div>
     </section>

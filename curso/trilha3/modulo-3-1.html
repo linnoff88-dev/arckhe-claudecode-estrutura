@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MêÂ³dulo 3.1 ê¢â¬â Modo ExêÂ©rcito: Multi-Agentes e UltraPlan | Por Dentro do Claude Code</title>
+  <title>Módulo 3.1 — Modo Exército: Multi-Agentes e UltraPlan | Por Dentro do Claude Code</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -63,35 +63,7 @@
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-900\/20 { background-color: rgba(5, 150, 105, 0.08); }
     html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
+  </style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -101,21 +73,21 @@
       <div class="flex justify-between items-center h-14">
         <div class="flex items-center space-x-4">
           <a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300">
-            <span class="text-2xl">ê°Å¸âÂ</span>
+            <span class="text-2xl">🔍</span>
             <span class="font-bold text-lg hidden sm:inline">Por Dentro do Claude Code</span>
           </a>
           <span class="text-neutral-600">|</span>
-          <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a>
+          <a href="https://linnoff88-dev.github.io/arckhe-claudecode-estrutura" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a>
         </div>
         <div class="flex items-center space-x-1 sm:space-x-2">
           <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors">
             <span class="sm:hidden">T1</span><span class="hidden sm:inline">Fundamentos</span>
           </a>
           <a href="../trilha2/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition-colors">
-            <span class="sm:hidden">T2</span><span class="hidden sm:inline">NêÂºcleo</span>
+            <span class="sm:hidden">T2</span><span class="hidden sm:inline">Núcleo</span>
           </a>
           <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10">
-            <span class="sm:hidden">T3</span><span class="hidden sm:inline">AvanêÂ§ado</span>
+            <span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span>
           </a>
           <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2">
             <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -129,32 +101,32 @@
   <!-- Breadcrumb -->
   <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
     <div class="flex items-center space-x-2 text-sm text-neutral-400">
-      <a href="../../index.html" class="hover:text-purple-400">InêÂ­cio</a>
+      <a href="../../index.html" class="hover:text-purple-400">Início</a>
       <span>/</span>
       <a href="index.html" class="hover:text-purple-400">Trilha 3</a>
       <span>/</span>
-      <span class="text-purple-400">MêÂ³dulo 3.1</span>
+      <span class="text-purple-400">Módulo 3.1</span>
     </div>
   </nav>
 
   <!-- Header -->
   <header class="bg-gradient-to-br from-purple-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MêâDULO 3.1</span>
-      <h1 class="text-3xl sm:text-4xl font-bold mb-4">ê¢Å¡âê¯Â¸Â Modo ExêÂ©rcito: Multi-Agentes e UltraPlan</h1>
-      <p class="text-lg text-neutral-400 max-w-3xl">Quando um agente nêÂ£o êÂ© suficiente, o Claude Code implanta um exêÂ©rcito. Um lêÂ­der coordena trabalhadores especializados, e o UltraPlan teletransporta o planejamento para a nuvem.</p>
+      <span class="inline-block px-3 py-1 bg-purple-500/20 text-purple-400 text-xs font-semibold rounded-full mb-4">MÓDULO 3.1</span>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">⚔️ Modo Exército: Multi-Agentes e UltraPlan</h1>
+      <p class="text-lg text-neutral-400 max-w-3xl">Quando um agente não é suficiente, o Claude Code implanta um exército. Um líder coordena trabalhadores especializados, e o UltraPlan teletransporta o planejamento para a nuvem.</p>
       <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">6</div>
-          <div class="text-xs text-neutral-400">TêÂ³picos</div>
+          <div class="text-xs text-neutral-400">Tópicos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">30</div>
           <div class="text-xs text-neutral-400">Minutos</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
-          <div class="text-xl font-bold text-purple-400">AvanêÂ§ado</div>
-          <div class="text-xs text-neutral-400">NêÂ­vel</div>
+          <div class="text-xl font-bold text-purple-400">Avançado</div>
+          <div class="text-xs text-neutral-400">Nível</div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600">
           <div class="text-xl font-bold text-purple-400">Teoria</div>
@@ -173,43 +145,43 @@
     <section id="topico-1" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span>
-        <h2 class="text-2xl font-bold">ê°Å¸ââ LêÂ­der de Equipe</h2>
+        <h2 class="text-2xl font-bold">👑 Líder de Equipe</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">O Modo ExêÂ©rcito do Claude Code funciona com um coordenador central ê¢â¬â o LêÂ­der de Equipe. Ele orquestra trabalhadores especializados, roteia permissêÂµes entre eles e envia tarefas via sistema de mailbox. O lêÂ­der nunca executa trabalho diretamente: sua funêÂ§êÂ£o êÂ© planejar, distribuir e supervisionar.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">O Modo Exército do Claude Code funciona com um coordenador central — o Líder de Equipe. Ele orquestra trabalhadores especializados, roteia permissões entre eles e envia tarefas via sistema de mailbox. O líder nunca executa trabalho diretamente: sua função é planejar, distribuir e supervisionar.</p>
 
       <!-- Diagram -->
       <div class="my-8 rounded-xl overflow-hidden border border-dark-600">
-        <img src="../../doc/claude_code_arquitetura_pt_br/claude_code_imgs/diagrama_exercito_pt.png" alt="Diagrama do Modo ExêÂ©rcito com lêÂ­der e trabalhadores" class="w-full">
-        <div class="p-4 bg-dark-800 text-sm text-neutral-400">Arquitetura do Modo ExêÂ©rcito: lêÂ­der coordena trabalhadores via mailbox com roteamento de permissêÂµes.</div>
+        <img src="../../doc/claude_code_arquitetura_pt_br/claude_code_imgs/diagrama_exercito_pt.png" alt="Diagrama do Modo Exército com líder e trabalhadores" class="w-full">
+        <div class="p-4 bg-dark-800 text-sm text-neutral-400">Arquitetura do Modo Exército: líder coordena trabalhadores via mailbox com roteamento de permissões.</div>
       </div>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">Como o LêÂ­der Coordena</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">Como o Líder Coordena</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Planejamento centralizado</strong> ê¢â¬â o lêÂ­der recebe a tarefa principal e a decompêÂµe em subtarefas atêÂ´micas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Planejamento centralizado</strong> — o líder recebe a tarefa principal e a decompõe em subtarefas atômicas</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Roteamento de permissêÂµes</strong> ê¢â¬â cada trabalhador recebe apenas as permissêÂµes necessêÂ¡rias para sua subtarefa</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Roteamento de permissões</strong> — cada trabalhador recebe apenas as permissões necessárias para sua subtarefa</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">SupervisêÂ£o contêÂ­nua</strong> ê¢â¬â o lêÂ­der monitora o progresso e pode realocar tarefas se um trabalhador falhar</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Supervisão contínua</strong> — o líder monitora o progresso e pode realocar tarefas se um trabalhador falhar</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">DistribuiêÂ§êÂ£o via mailbox</strong> ê¢â¬â comunicaêÂ§êÂ£o assêÂ­ncrona estruturada entre lêÂ­der e trabalhadores</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Distribuição via mailbox</strong> — comunicação assíncrona estruturada entre líder e trabalhadores</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ Dica: Maximize a EficiêÂªncia do LêÂ­der</h3>
-        <p class="text-neutral-300 leading-relaxed">O lêÂ­der êÂ© mais eficiente quando recebe tarefas bem definidas e decomponêÂ­veis. Evite tarefas vagas como "melhore o projeto" ê¢â¬â prefira "refatore os 5 mêÂ³dulos de autenticaêÂ§êÂ£o para usar o novo padrêÂ£o de middleware". Quanto mais claro o objetivo, melhor a decomposiêÂ§êÂ£o em subtarefas e mais eficiente a distribuiêÂ§êÂ£o entre trabalhadores.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Dica: Maximize a Eficiência do Líder</h3>
+        <p class="text-neutral-300 leading-relaxed">O líder é mais eficiente quando recebe tarefas bem definidas e decomponíveis. Evite tarefas vagas como "melhore o projeto" — prefira "refatore os 5 módulos de autenticação para usar o novo padrão de middleware". Quanto mais claro o objetivo, melhor a decomposição em subtarefas e mais eficiente a distribuição entre trabalhadores.</p>
       </div>
     </section>
 
@@ -219,9 +191,9 @@
     <section id="topico-2" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¬ Sistema de Mailbox</h2>
+        <h2 class="text-2xl font-bold">📬 Sistema de Mailbox</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">A comunicaêÂ§êÂ£o entre lêÂ­der e trabalhadores acontece via mensagens estruturadas ê¢â¬â o sistema de mailbox. Cada trabalhador tem sua caixa de entrada e pode enviar mensagens de volta ao lêÂ­der. Quando um trabalhador precisa de uma permissêÂ£o que nêÂ£o possui, ele solicita ao lêÂ­der via mailbox, que decide se concede ou nêÂ£o.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">A comunicação entre líder e trabalhadores acontece via mensagens estruturadas — o sistema de mailbox. Cada trabalhador tem sua caixa de entrada e pode enviar mensagens de volta ao líder. Quando um trabalhador precisa de uma permissão que não possui, ele solicita ao líder via mailbox, que decide se concede ou não.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -229,42 +201,42 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tarefa (lêÂ­der ê¢â â trabalhador)</strong> ê¢â¬â contêÂ©m descriêÂ§êÂ£o, arquivos alvo, permissêÂµes concedidas e critêÂ©rios de sucesso</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tarefa (líder → trabalhador)</strong> — contém descrição, arquivos alvo, permissões concedidas e critérios de sucesso</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Status (trabalhador ê¢â â lêÂ­der)</strong> ê¢â¬â reporta progresso, resultados parciais ou conclusêÂ£o da subtarefa</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Status (trabalhador → líder)</strong> — reporta progresso, resultados parciais ou conclusão da subtarefa</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Pedido de permissêÂ£o (trabalhador ê¢â â lêÂ­der)</strong> ê¢â¬â quando o trabalhador precisa de acesso que nêÂ£o foi concedido inicialmente</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Pedido de permissão (trabalhador → líder)</strong> — quando o trabalhador precisa de acesso que não foi concedido inicialmente</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">AssêÂ­ncrono por design</strong> ê¢â¬â trabalhadores nêÂ£o ficam bloqueados esperando resposta; continuam o que podem</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Assíncrono por design</strong> — trabalhadores não ficam bloqueados esperando resposta; continuam o que podem</p>
           </div>
         </div>
       </div>
 
       <!-- Box: Dados/Pesquisa -->
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">ê°Å¸âÅ  Fluxo de ComunicaêÂ§êÂ£o</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">📊 Fluxo de Comunicação</h3>
         <div class="space-y-4">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">LatêÂªncia mêÂ©dia:</strong> mensagens entre lêÂ­der e trabalhador sêÂ£o processadas em milissegundos dentro do mesmo host</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Latência média:</strong> mensagens entre líder e trabalhador são processadas em milissegundos dentro do mesmo host</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Formato estruturado:</strong> JSON com campos padronizados ê¢â¬â tipo, origem, destino, payload e timestamp</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Formato estruturado:</strong> JSON com campos padronizados — tipo, origem, destino, payload e timestamp</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Fila persistente:</strong> mensagens nêÂ£o se perdem se um trabalhador estiver ocupado ê¢â¬â ficam na fila atêÂ© serem consumidas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Fila persistente:</strong> mensagens não se perdem se um trabalhador estiver ocupado — ficam na fila até serem consumidas</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Escalabilidade:</strong> o sistema suporta dezenas de trabalhadores simultêÂ¢neos sem degradaêÂ§êÂ£o</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Escalabilidade:</strong> o sistema suporta dezenas de trabalhadores simultâneos sem degradação</p>
           </div>
         </div>
       </div>
@@ -276,9 +248,9 @@
     <section id="topico-3" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¥ê¯Â¸Â PainêÂ©is tmux/iTerm2</h2>
+        <h2 class="text-2xl font-bold">🖥️ Painéis tmux/iTerm2</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Cada trabalhador do exêÂ©rcito roda em seu prêÂ³prio painel isolado ê¢â¬â seja tmux ou iTerm2. Isso garante isolamento total de processos: um trabalhador travado nêÂ£o afeta os outros. Cada painel tem seu prêÂ³prio stdout, stderr e estado de execuêÂ§êÂ£o.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Cada trabalhador do exército roda em seu próprio painel isolado — seja tmux ou iTerm2. Isso garante isolamento total de processos: um trabalhador travado não afeta os outros. Cada painel tem seu próprio stdout, stderr e estado de execução.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -286,27 +258,27 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">tmux (Linux/macOS)</strong> ê¢â¬â multiplexador de terminal. Cada trabalhador em um pane separado. Funciona em servidores remotos sem GUI.</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">tmux (Linux/macOS)</strong> — multiplexador de terminal. Cada trabalhador em um pane separado. Funciona em servidores remotos sem GUI.</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">iTerm2 (macOS apenas)</strong> ê¢â¬â terminal nativo com tabs. IntegraêÂ§êÂ£o mais visual, mas limitado ao macOS local.</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">iTerm2 (macOS apenas)</strong> — terminal nativo com tabs. Integração mais visual, mas limitado ao macOS local.</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Isolamento de processo</strong> ê¢â¬â cada painel êÂ© um processo independente com seu prêÂ³prio PID e êÂ¡rvore de processos</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Isolamento de processo</strong> — cada painel é um processo independente com seu próprio PID e árvore de processos</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Fallback automêÂ¡tico</strong> ê¢â¬â se iTerm2 nêÂ£o estiver disponêÂ­vel, o sistema automaticamente usa tmux</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Fallback automático</strong> — se iTerm2 não estiver disponível, o sistema automaticamente usa tmux</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ Monitorando Trabalhadores</h3>
-        <p class="text-neutral-300 leading-relaxed">Use tmux com painêÂ©is nomeados para acompanhar cada trabalhador em tempo real. O comando <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">tmux list-panes</code> mostra todos os painêÂ©is ativos. Configure layouts automêÂ¡ticos com <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">tmux select-layout tiled</code> para visualizar todos os trabalhadores simultaneamente. No iTerm2, use a funcionalidade de broadcast para enviar comandos a todos os painêÂ©is de uma vez.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Monitorando Trabalhadores</h3>
+        <p class="text-neutral-300 leading-relaxed">Use tmux com painéis nomeados para acompanhar cada trabalhador em tempo real. O comando <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">tmux list-panes</code> mostra todos os painéis ativos. Configure layouts automáticos com <code class="bg-dark-700 px-2 py-0.5 rounded text-sm">tmux select-layout tiled</code> para visualizar todos os trabalhadores simultaneamente. No iTerm2, use a funcionalidade de broadcast para enviar comandos a todos os painéis de uma vez.</p>
       </div>
     </section>
 
@@ -316,9 +288,9 @@
     <section id="topico-4" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">4</span>
-        <h2 class="text-2xl font-bold">ê¢Å¡Â¡ Agentes In-Process</h2>
+        <h2 class="text-2xl font-bold">⚡ Agentes In-Process</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Nem todo trabalhador precisa de um processo separado. Agentes in-process usam fork dentro do mesmo processo Node/Bun, com AsyncLocalStorage para isolamento de contexto. SêÂ£o mais leves, iniciam instantaneamente e compartilham cache ê¢â¬â ideais para tarefas curtas e paralelas.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Nem todo trabalhador precisa de um processo separado. Agentes in-process usam fork dentro do mesmo processo Node/Bun, com AsyncLocalStorage para isolamento de contexto. São mais leves, iniciam instantaneamente e compartilham cache — ideais para tarefas curtas e paralelas.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
@@ -326,38 +298,38 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Mesmo processo, contextos isolados</strong> ê¢â¬â AsyncLocalStorage cria escopos independentes dentro do mesmo event loop</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Mesmo processo, contextos isolados</strong> — AsyncLocalStorage cria escopos independentes dentro do mesmo event loop</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">InicializaêÂ§êÂ£o instantêÂ¢nea</strong> ê¢â¬â sem overhead de criaêÂ§êÂ£o de processo ou alocaêÂ§êÂ£o de painel tmux</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Inicialização instantânea</strong> — sem overhead de criação de processo ou alocação de painel tmux</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Cache compartilhado</strong> ê¢â¬â agentes in-process aproveitam o cache de prompt do processo pai automaticamente</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Cache compartilhado</strong> — agentes in-process aproveitam o cache de prompt do processo pai automaticamente</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">PropagaêÂ§êÂ£o automêÂ¡tica</strong> ê¢â¬â o contexto segue atravêÂ©s de callbacks, Promises e chains assêÂ­ncronas sem vazamento</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Propagação automática</strong> — o contexto segue através de callbacks, Promises e chains assíncronas sem vazamento</p>
           </div>
         </div>
       </div>
 
       <!-- Box: Dados/Pesquisa -->
       <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">ê°Å¸âÅ  Performance Comparada</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">📊 Performance Comparada</h3>
         <div class="space-y-4">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tempo de criaêÂ§êÂ£o:</strong> in-process ~1ms vs tmux/iTerm2 ~200-500ms ê¢â¬â diferenêÂ§a de 200x</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tempo de criação:</strong> in-process ~1ms vs tmux/iTerm2 ~200-500ms — diferença de 200x</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Uso de memêÂ³ria:</strong> in-process compartilha heap do processo pai vs processo separado aloca ~50-100MB novo</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Uso de memória:</strong> in-process compartilha heap do processo pai vs processo separado aloca ~50-100MB novo</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Cache de prompt:</strong> in-process herda 100% do cache vs processo separado comeêÂ§a do zero</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Cache de prompt:</strong> in-process herda 100% do cache vs processo separado começa do zero</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
@@ -373,14 +345,14 @@
     <section id="topico-5" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span>
-        <h2 class="text-2xl font-bold">ê¢ËÂê¯Â¸Â UltraPlan</h2>
+        <h2 class="text-2xl font-bold">☁️ UltraPlan</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">O UltraPlan êÂ© o teletransporte do Claude Code para a nuvem. VocêÂª envia um prompt, um agente remoto projeta o plano completo, vocêÂª aprova pelo browser, e a execuêÂ§êÂ£o volta para o ambiente local. êâ° a ponte entre planejamento escalêÂ¡vel na nuvem e execuêÂ§êÂ£o segura na sua mêÂ¡quina.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">O UltraPlan é o teletransporte do Claude Code para a nuvem. Você envia um prompt, um agente remoto projeta o plano completo, você aprova pelo browser, e a execução volta para o ambiente local. É a ponte entre planejamento escalável na nuvem e execução segura na sua máquina.</p>
 
       <!-- Diagram -->
       <div class="my-8 rounded-xl overflow-hidden border border-dark-600">
         <img src="../../doc/claude_code_arquitetura_pt_br/claude_code_imgs/diagrama_ultraplan_pt.png" alt="Diagrama do fluxo UltraPlan" class="w-full">
-        <div class="p-4 bg-dark-800 text-sm text-neutral-400">Fluxo completo do UltraPlan: prompt local ê¢â â planejamento na nuvem ê¢â â aprovaêÂ§êÂ£o no browser ê¢â â execuêÂ§êÂ£o local.</div>
+        <div class="p-4 bg-dark-800 text-sm text-neutral-400">Fluxo completo do UltraPlan: prompt local → planejamento na nuvem → aprovação no browser → execução local.</div>
       </div>
 
       <!-- Box: Conceito Principal -->
@@ -389,27 +361,27 @@
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">1. Envio do prompt</strong> ê¢â¬â vocêÂª descreve a tarefa localmente; o Claude Code empacota contexto e envia para a nuvem</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">1. Envio do prompt</strong> — você descreve a tarefa localmente; o Claude Code empacota contexto e envia para a nuvem</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">2. Planejamento remoto</strong> ê¢â¬â um agente na nuvem analisa o contexto e projeta um plano detalhado com subtarefas</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">2. Planejamento remoto</strong> — um agente na nuvem analisa o contexto e projeta um plano detalhado com subtarefas</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">3. AprovaêÂ§êÂ£o no browser</strong> ê¢â¬â o plano êÂ© apresentado em uma interface web para revisêÂ£o e aprovaêÂ§êÂ£o humana</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">3. Aprovação no browser</strong> — o plano é apresentado em uma interface web para revisão e aprovação humana</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">4. ExecuêÂ§êÂ£o local</strong> ê¢â¬â apêÂ³s aprovaêÂ§êÂ£o, o plano volta para a mêÂ¡quina local e êÂ© executado pelo exêÂ©rcito de agentes</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">4. Execução local</strong> — após aprovação, o plano volta para a máquina local e é executado pelo exército de agentes</p>
           </div>
         </div>
       </div>
 
-      <!-- Box: Dica PrêÂ¡tica -->
+      <!-- Box: Dica Prática -->
       <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-        <h3 class="text-lg font-bold text-primary mb-3">ê°Å¸âÂ¡ Quando Usar UltraPlan</h3>
-        <p class="text-neutral-300 leading-relaxed">UltraPlan brilha em tarefas complexas que exigem planejamento profundo ê¢â¬â refatoraêÂ§êÂµes grandes, migraêÂ§êÂµes de framework, ou reestruturaêÂ§êÂµes de arquitetura. O planejamento na nuvem tem acesso a mais compute e tempo de raciocêÂ­nio do que o ambiente local, resultando em planos mais detalhados e menos erros de execuêÂ§êÂ£o. Use-o quando a tarefa êÂ© grande demais para planejar em uma êÂºnica sessêÂ£o local.</p>
+        <h3 class="text-lg font-bold text-primary mb-3">💡 Quando Usar UltraPlan</h3>
+        <p class="text-neutral-300 leading-relaxed">UltraPlan brilha em tarefas complexas que exigem planejamento profundo — refatorações grandes, migrações de framework, ou reestruturações de arquitetura. O planejamento na nuvem tem acesso a mais compute e tempo de raciocínio do que o ambiente local, resultando em planos mais detalhados e menos erros de execução. Use-o quando a tarefa é grande demais para planejar em uma única sessão local.</p>
       </div>
     </section>
 
@@ -419,29 +391,29 @@
     <section id="topico-6" class="mb-16">
       <div class="flex items-center space-x-4 mb-6">
         <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span>
-        <h2 class="text-2xl font-bold">ê°Å¸âÂ¦ Git Bundles</h2>
+        <h2 class="text-2xl font-bold">📦 Git Bundles</h2>
       </div>
-      <p class="text-neutral-300 mb-6 leading-relaxed">Para que o agente remoto do UltraPlan tenha contexto do seu projeto, o Claude Code usa Git Bundles para semear o ambiente na nuvem. O processo tem mêÂºltiplos fallbacks para garantir que o cêÂ³digo chegue lêÂ¡, independentemente do tamanho do repositêÂ³rio ou estado do working directory.</p>
+      <p class="text-neutral-300 mb-6 leading-relaxed">Para que o agente remoto do UltraPlan tenha contexto do seu projeto, o Claude Code usa Git Bundles para semear o ambiente na nuvem. O processo tem múltiplos fallbacks para garantir que o código chegue lá, independentemente do tamanho do repositório ou estado do working directory.</p>
 
       <!-- Box: Conceito Principal -->
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-6 mb-6">
-        <h3 class="text-lg font-bold text-purple-400 mb-4">EstratêÂ©gia de Fallback dos Bundles</h3>
+        <h3 class="text-lg font-bold text-purple-400 mb-4">Estratégia de Fallback dos Bundles</h3>
         <div class="space-y-3">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 1 ê¢â¬â HistêÂ³rico completo</strong> ê¢â¬â envia o repositêÂ³rio inteiro como bundle, incluindo todo o histêÂ³rico de commits</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 1 — Histórico completo</strong> — envia o repositório inteiro como bundle, incluindo todo o histórico de commits</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 2 ê¢â¬â Apenas HEAD</strong> ê¢â¬â se o histêÂ³rico for grande demais, envia apenas o commit atual (shallow clone)</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 2 — Apenas HEAD</strong> — se o histórico for grande demais, envia apenas o commit atual (shallow clone)</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 3 ê¢â¬â Squash</strong> ê¢â¬â comprime todos os commits em um êÂºnico commit e envia como bundle mêÂ­nimo</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Tentativa 3 — Squash</strong> — comprime todos os commits em um único commit e envia como bundle mínimo</p>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 mt-1">&#9679;</span>
-            <p class="text-neutral-300"><strong class="text-neutral-100">Captura de stash</strong> ê¢â¬â alteraêÂ§êÂµes nêÂ£o commitadas sêÂ£o preservadas via stash e incluêÂ­das no bundle</p>
+            <p class="text-neutral-300"><strong class="text-neutral-100">Captura de stash</strong> — alterações não commitadas são preservadas via stash e incluídas no bundle</p>
           </div>
         </div>
       </div>
@@ -456,11 +428,11 @@
           <ul class="space-y-3">
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">Commitar alteraêÂ§êÂµes importantes antes de usar UltraPlan</span>
+              <span class="text-neutral-300">Commitar alterações importantes antes de usar UltraPlan</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">Manter o repositêÂ³rio limpo para bundles menores e mais rêÂ¡pidos</span>
+              <span class="text-neutral-300">Manter o repositório limpo para bundles menores e mais rápidos</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
@@ -468,7 +440,7 @@
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-emerald-400 mt-0.5">&#10003;</span>
-              <span class="text-neutral-300">Revisar o plano no browser antes de aprovar a execuêÂ§êÂ£o</span>
+              <span class="text-neutral-300">Revisar o plano no browser antes de aprovar a execução</span>
             </li>
           </ul>
         </div>
@@ -480,11 +452,11 @@
           <ul class="space-y-3">
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
-              <span class="text-neutral-300">Enviar repositêÂ³rios com binêÂ¡rios grandes sem .gitignore</span>
+              <span class="text-neutral-300">Enviar repositórios com binários grandes sem .gitignore</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
-              <span class="text-neutral-300">Aprovar planos sem revisêÂ£o ê¢â¬â sempre verifique as subtarefas</span>
+              <span class="text-neutral-300">Aprovar planos sem revisão — sempre verifique as subtarefas</span>
             </li>
             <li class="flex items-start space-x-2">
               <span class="text-red-400 mt-0.5">&#10007;</span>
@@ -500,46 +472,46 @@
     </section>
 
     <!-- ============================================================ -->
-    <!-- RESUMO DO MêâDULO -->
+    <!-- RESUMO DO MÓDULO -->
     <!-- ============================================================ -->
     <section class="mb-12">
       <div class="bg-gradient-to-br from-purple-900/40 via-dark-800 to-dark-800 rounded-xl border border-purple-500/30 p-8">
         <h2 class="text-2xl font-bold mb-6 flex items-center">
-          <span class="mr-3">ê°Å¸ââ¹</span> Resumo do MêÂ³dulo
+          <span class="mr-3">📋</span> Resumo do Módulo
         </h2>
         <div class="space-y-4 mb-8">
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">O LêÂ­der de Equipe coordena trabalhadores, distribui tarefas e roteia permissêÂµes via mailbox</span>
+            <span class="text-neutral-300">O Líder de Equipe coordena trabalhadores, distribui tarefas e roteia permissões via mailbox</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">O sistema de mailbox usa mensagens estruturadas assêÂ­ncronas para comunicaêÂ§êÂ£o lêÂ­der-trabalhador</span>
+            <span class="text-neutral-300">O sistema de mailbox usa mensagens estruturadas assíncronas para comunicação líder-trabalhador</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">PainêÂ©is tmux/iTerm2 garantem isolamento total de processo para cada trabalhador</span>
+            <span class="text-neutral-300">Painéis tmux/iTerm2 garantem isolamento total de processo para cada trabalhador</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">Agentes in-process com AsyncLocalStorage sêÂ£o 200x mais rêÂ¡pidos de criar e compartilham cache</span>
+            <span class="text-neutral-300">Agentes in-process com AsyncLocalStorage são 200x mais rápidos de criar e compartilham cache</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">UltraPlan teletransporta o planejamento para a nuvem com aprovaêÂ§êÂ£o humana no browser</span>
+            <span class="text-neutral-300">UltraPlan teletransporta o planejamento para a nuvem com aprovação humana no browser</span>
           </div>
           <div class="flex items-start space-x-3">
             <span class="text-purple-400 font-bold mt-0.5">&#10003;</span>
-            <span class="text-neutral-300">Git Bundles semeiam o ambiente remoto com fallback progressivo: completo ê¢â â HEAD ê¢â â squash</span>
+            <span class="text-neutral-300">Git Bundles semeiam o ambiente remoto com fallback progressivo: completo → HEAD → squash</span>
           </div>
         </div>
         <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-          <h3 class="font-semibold text-purple-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3>
-          <p class="text-neutral-300">3.2 - ê°Å¸Åâ° A Ponte</p>
+          <h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3>
+          <p class="text-neutral-300">3.2 - 🌉 A Ponte</p>
         </div>
         <div class="flex flex-col sm:flex-row gap-4">
-          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">ê¢â Â Voltar para Trilha</a>
-          <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
+          <a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Voltar para Trilha</a>
+          <a href="modulo-3-2.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Próximo Módulo →</a>
         </div>
       </div>
     </section>
